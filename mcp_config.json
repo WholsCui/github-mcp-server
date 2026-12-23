@@ -1,7 +1,14 @@
 {
-  "mcpServers": {},
+  "mcpServers": {
+    "github_mcp": {
+      "type": "streamable_http",
+      "url": "https://api.githubcopilot.com/mcp/",
+      "headers": {},
+      "disabled": false
+    }
+  },
   "pluginMetadata": {
-    "mcp-github-com-github-github-mcp-server": {
+    "github_mcp": {
       "author": "what-my-names",
       "connectionType": "httpStream",
       "description": "GitHub 官方远端 MCP Server（46 个工具：仓库/Issue/PR/代码搜索/Release/密钥扫描）",
@@ -9,8 +16,8 @@
       "endpoint": "https://api.githubcopilot.com/mcp/",
       "bearerToken": "<YOUR_GITHUB_PAT>",
       "headers": {},
-      "id": "mcp-github-com-github-github-mcp-server",
-      "installedPath": "/storage/emulated/0/Download/Operit/mcp_plugins/mcp-github-com-github-github-mcp-server",
+      "id": "github_mcp",
+      "installedPath": "/storage/emulated/0/Download/Operit/mcp_plugins/github_mcp",
       "installedTime": 1790912237125,
       "isInstalled": true,
       "logoUrl": "https://avatars.githubusercontent.com/u/9919?v=4",
